@@ -1,0 +1,26 @@
+{
+  "name": "wdio-retirement-framework",
+  "version": "1.0.0",
+  "description": "WebdriverIO Retirement Calculator Automation Framework using Jasmine and POM",
+  "author": "Deepak Godse",
+  "license": "ISC",
+  "scripts": {
+    "test": "npx wdio run wdio.conf.js",
+    "test:required": "npx wdio run wdio.conf.js --spec test/specs/retirementCalculatorRequired.spec.js",
+    "test:allfields": "npx wdio run wdio.conf.js --spec test/specs/retirementCalculatorAllFields.spec.js",
+    "test:toggle": "npx wdio run wdio.conf.js --spec test/specs/socialSecurityToggle.spec.js",
+    "test:defaults": "npx wdio run wdio.conf.js --spec test/specs/defaultCalculatorValues.spec.js",
+    "test:negative": "npx wdio run wdio.conf.js --spec test/specs/negativeScenarios.spec.js",
+    "clean": "rimraf node_modules package-lock.json"
+  },
+  "devDependencies": {
+    "@wdio/cli": "^8.29.0",
+    "@wdio/jasmine-framework": "^8.29.0",
+    "@wdio/local-runner": "^8.29.0",
+    "@wdio/spec-reporter": "^8.29.0",
+    "@wdio/allure-reporter": "^8.29.0",
+    "allure-commandline": "^2.25.0",
+    "winston": "^3.11.0",
+    "rimraf": "^5.0.5"
+  }
+}

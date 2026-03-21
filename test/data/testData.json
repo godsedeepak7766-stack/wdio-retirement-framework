@@ -1,0 +1,49 @@
+{
+    "validData": {
+        "currentAge": "40",
+        "retirementAge": "68",
+        "currentIncome": "100000",
+        "spouseIncome": "75000",
+        "currentSavings": "500000",
+        "annualSavings": "10",
+        "savingsIncreaseRate": "2"
+    },
+    "socialSecurityData": {
+        "maritalStatus": "married",
+        "socialSecurityOverride": "4000"
+    },
+    "defaultValues": {
+        "additionalIncome": "500",
+        "retirementDuration": "20",
+        "inflationIncrease": true,
+        "retirementAnnualIncome": "80",
+        "preRetirementRoi": "8",
+        "postRetirementRoi": "5"
+    },
+    "invalidData": {
+        "emptyFields": {
+            "currentAge": "",
+            "retirementAge": "",
+            "currentIncome": "",
+            "currentSavings": "",
+            "annualSavings": "",
+            "savingsIncreaseRate": ""
+        },
+        "retirementAgeLessThanCurrentAge": {
+            "currentAge": "50",
+            "retirementAge": "40",
+            "currentIncome": "100000",
+            "currentSavings": "500000",
+            "annualSavings": "10",
+            "savingsIncreaseRate": "2"
+        },
+        "invalidNumericInputs": {
+            "currentAge": "abc",
+            "retirementAge": "xyz",
+            "currentIncome": "-5000",
+            "currentSavings": "!@#$",
+            "annualSavings": "150",
+            "savingsIncreaseRate": "-10"
+        }
+    }
+}
